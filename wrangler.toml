@@ -1,0 +1,6 @@
+# Cloudflare Pages deployment (via @cloudflare/next-on-pages)
+name = "cloudcore-next"
+pages_build_output_dir = ".vercel/output/static"
+
+[vars]
+NEXT_PUBLIC_CMS_URL = "" # Set to your CMS API URL (e.g., "https://cloudcore-cms.yourname.workers.dev/api/v1")
