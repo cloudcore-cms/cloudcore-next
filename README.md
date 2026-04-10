@@ -1,61 +1,41 @@
 # Cloudcore Next.js Frontend
 
-A Next.js 14+ App Router starter for Cloudcore CMS.
+A Next.js App Router starter for [Cloudcore CMS](https://github.com/cloudcore-cms/cloudcore-cms).
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/cloudcore-cms/cloudcore-next)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/cloudcore-cms/cloudcore-next)
+[![Deploy to Cloudflare Pages](https://img.shields.io/badge/Deploy%20to-Cloudflare%20Pages-F38020?logo=cloudflare)](https://dash.cloudflare.com/?to=/:account/pages/new/provider/github)
 
 ## Quick Start
 
 ```bash
-# Install dependencies
 npm install
-
-# Configure CMS URL
-# Create .env.local file with:
-NEXT_PUBLIC_CMS_URL=http://localhost:8787/api/v1
-
-# Start development
+cp .env.example .env.local
+# Edit .env.local: set your CMS or Public API URL
 npm run dev
-```
-
-## Structure
-
-```
-app/
-├── layout.tsx           # Root layout
-├── page.tsx             # Homepage
-├── blog/
-│   ├── page.tsx         # Blog listing
-│   └── [slug]/
-│       └── page.tsx     # Single post
-└── [...slug]/
-    └── page.tsx         # Dynamic pages
-components/
-└── BlockRenderer.tsx    # Renders CMS content blocks
-lib/
-└── api.ts               # CMS API client
+# http://localhost:3000
 ```
 
 ## Environment Variables
 
 | Variable | Description |
-|----------|-------------|
-| `NEXT_PUBLIC_CMS_URL` | Cloudcore CMS API URL (default: `http://localhost:8787/api/v1`) |
+|---|---|
+| `NEXT_PUBLIC_CMS_URL` | Cloudcore API URL (default: `http://localhost:8787/api/v1`) |
 
-## Build & Deploy
+For production, point at the [Public API](https://github.com/cloudcore-cms/cloudcore-api) (e.g., `https://api.yourdomain.com`).
+
+## Deploy
 
 ```bash
-# Build
 npm run build
-
-# Start production
-npm run start
 ```
 
-Deploy to Vercel, Netlify, or any Node.js hosting.
+**Vercel:** Click the button above or `npx vercel`
 
-## Features
+**Netlify:** Click the button above or `npx netlify deploy --build`
 
-- Server-side rendering (SSR)
-- Static site generation (SSG) ready
-- SEO-friendly with metadata API
-- TypeScript support
-- Tailwind CSS styling
+**Cloudflare Pages:** Requires `@cloudflare/next-on-pages`
+
+## License
+
+MIT
