@@ -1,5 +1,7 @@
 # Cloudcore Next.js Frontend
 
+![CI](https://github.com/cloudcore-cms/cloudcore-next/actions/workflows/ci.yml/badge.svg)
+
 A Next.js App Router starter for [Cloudcore CMS](https://github.com/cloudcore-cms/cloudcore-cms).
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/cloudcore-cms/cloudcore-next)
